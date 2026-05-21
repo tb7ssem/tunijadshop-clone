@@ -1,0 +1,41 @@
+.product-page-content {
+  padding: 20px;
+}
+
+.product-detail-container {
+  display: flex;
+  gap: 20px;
+}
+
+.product-image {
+  width: 300px;
+}
+
+.product-info h1 {
+  margin-top: 0;
+}
+
+.product-price {
+  font-size: 24px;
+  color: #e41e31;
+  font-weight: bold;
+}
+
+.product-old-price {
+  text-decoration: line-through;
+  color: #777;
+}
+
+.add-to-cart-btn {
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #218838;
+}

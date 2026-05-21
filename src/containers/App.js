@@ -3,6 +3,8 @@ import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
 import { AppProvider } from "../context/AppContext";
 import HomePage from "./HomePage";
 import ProductPage from "./ProductPage";
+import CartPage from "../pages/CartPage";
+import FavoritesPage from "../pages/FavoritesPage";
 import "./App.css";
 
 function App() {
@@ -13,6 +15,8 @@ function App() {
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/product/:id" element={<ProductPage />} />
+            <Route path="/cart" element={<CartPage />} />
+            <Route path="/favorites" element={<FavoritesPage />} />
           </Routes>
         </div>
       </Router>
